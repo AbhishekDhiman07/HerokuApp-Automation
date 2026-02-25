@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-22T16:09:49 IST" name="HerokuApp Full Suite" finished-at="2026-02-22T16:10:29 IST" duration-ms="39365">
+    <groups>
+    </groups>
+    <test started-at="2026-02-22T16:09:49 IST" name="Regression Tests" finished-at="2026-02-22T16:10:29 IST" duration-ms="39365">
+      <class name="testcases.AlertsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.AlertsTest@75db5df9]" started-at="2026-02-22T16:10:19 IST" name="setup" finished-at="2026-02-22T16:10:21 IST" duration-ms="1560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateJSAlert()[pri:0, instance:testcases.AlertsTest@75db5df9]" started-at="2026-02-22T16:10:21 IST" name="validateJSAlert" finished-at="2026-02-22T16:10:28 IST" duration-ms="7012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateJSAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.AlertsTest@75db5df9]" started-at="2026-02-22T16:10:28 IST" name="tearDown" finished-at="2026-02-22T16:10:29 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.AlertsTest -->
+      <class name="testcases.DynamicLoadingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.DynamicLoadingTest@2362f559]" started-at="2026-02-22T16:09:50 IST" name="setup" finished-at="2026-02-22T16:09:54 IST" duration-ms="3799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateDynamicLoading()[pri:0, instance:testcases.DynamicLoadingTest@2362f559]" started-at="2026-02-22T16:09:54 IST" name="validateDynamicLoading" finished-at="2026-02-22T16:10:06 IST" duration-ms="12692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDynamicLoading -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.DynamicLoadingTest@2362f559]" started-at="2026-02-22T16:10:07 IST" name="tearDown" finished-at="2026-02-22T16:10:07 IST" duration-ms="625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.DynamicLoadingTest -->
+      <class name="testcases.FileUploadTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.FileUploadTest@33c911a1]" started-at="2026-02-22T16:10:07 IST" name="setup" finished-at="2026-02-22T16:10:09 IST" duration-ms="1505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateFileUpload()[pri:0, instance:testcases.FileUploadTest@33c911a1]" started-at="2026-02-22T16:10:09 IST" name="validateFileUpload" finished-at="2026-02-22T16:10:19 IST" duration-ms="9887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateFileUpload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.FileUploadTest@33c911a1]" started-at="2026-02-22T16:10:19 IST" name="tearDown" finished-at="2026-02-22T16:10:19 IST" duration-ms="704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.FileUploadTest -->
+    </test> <!-- Regression Tests -->
+  </suite> <!-- HerokuApp Full Suite -->
+</testng-results>

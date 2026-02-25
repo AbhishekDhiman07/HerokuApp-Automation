@@ -1,0 +1,9 @@
+base\BaseTest.class
+testcases\DynamicLoadingTest.class
+pages\DynamicLoadingPage.class
+listeners\TestListener.class
+pages\FileUploadPage.class
+testcases\AlertsTest.class
+utils\ScreenshotUtil.class
+pages\AlertsPage.class
+testcases\FileUploadTest.class
